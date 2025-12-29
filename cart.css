@@ -1,0 +1,157 @@
+:root
+{
+    --main-color:#133A5E ;
+    --secondary-color:#EEEEEE59;
+    --section-padding:15px 45px ; 
+}
+*{
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    text-transform: capitalize;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body
+{
+    padding: 0;
+    margin: 0;
+}
+.cart 
+{
+    padding: var(--section-padding);
+    display: grid;
+    grid-template-columns: 2fr  1fr;
+    gap: 40px;
+}
+.cart .left {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    overflow-y: auto;   
+    max-height: 80vh;  
+}
+
+
+.cart .left .cart_item img {
+    width: 80px;      
+    height: 80px;
+    object-fit: cover;  
+    border-radius: 10px;
+}
+
+
+
+
+.cart .quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.cart .quantity-controls input {
+    width: 40px;
+    text-align: center;
+}
+
+
+
+.cart .right
+{
+    height: 100%;
+    margin-top: 100px;
+    padding: 20px 50px;
+    grid-column:  2 / 3 ;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    border: 2px var(--main-color) solid;
+    flex-shrink: 0;   
+}
+
+
+.cart .right .cart_total
+{
+    width: 100%;
+    padding: 5px;
+    font-size: medium;
+    background-color: #f4f4f4;
+    color: var(--main-color);
+    text-align: left;
+}
+
+.cart .right .sub_total 
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    width: 100%;
+    border-bottom: 1px solid var(--main-color);
+
+}
+.cart .right .coupon_code
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 10px;
+    border-radius: 30px;
+    width: 100%;
+    border: 1px solid #abab;
+    -webkit-border-radius: 30px;
+    -moz-border-radius: 30px;
+    -ms-border-radius: 30px;
+    -o-border-radius: 30px;
+}
+
+.cart .right .coupon_code input
+{
+    border: none;
+    outline: none;
+    flex: 1;
+    font-size: 12px;
+}
+
+.cart .right .coupon_code button
+{
+    border: none;
+    background-color: transparent;
+    color: var(--main-color);
+}
+
+
+.cart .right .total_amount
+{
+        border-top: 1px solid var(--main-color);
+        padding: 20px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        width: 100%;
+}
+
+.cart .right .total_amount span
+{
+    font-size: small;
+}
+
+.cart .right .check_out
+{
+    padding: 10px 30px;
+    background-color: var(--main-color);
+    border: none;
+    outline: none;
+    color: white;
+    border-radius:10px  ;
+    -webkit-border-radius:10px  ;
+    -moz-border-radius:10px  ;
+    -ms-border-radius:10px  ;
+    -o-border-radius:10px  ;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
